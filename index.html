@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小奈良休閒農場 | Xiao Nara Leisure Farm</title>
+  <meta name="description" content="小奈良休閒農場 — 與可愛動物零距離互動，享受自然田園風光。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Top Banner -->
+<div class="top-banner">
+  🌿 歡迎來到小奈良休閒農場 — 營業時間 AM 9:30 ~ PM 5:30 &nbsp;|&nbsp; <a href="#contact">線上預約</a>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="header-top">
+    <a href="#notice">公告</a>
+    <a href="#faq">常見問題</a>
+    <a href="#contact">聯絡我們</a>
+  </div>
+  <div class="header-main">
+    <a href="#" class="logo">
+      小奈良
+      <span>Xiao Nara Leisure Farm</span>
+    </a>
+    <div class="header-icons">
+      <a href="#" aria-label="搜尋">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+      </a>
+      <a href="#" aria-label="收藏">
+        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </a>
+      <a href="#contact">預約</a>
+    </div>
+  </div>
+</header>
+
+<!-- Navigation -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-item highlight" href="#hero">首頁</a>
+    <div class="nav-item">
+      園區導覽
+      <div class="nav-dropdown">
+        <a href="#animals">可愛動物區</a>
+        <a href="#birds">珍禽觀賞區</a>
+        <a href="#farm">農場體驗區</a>
+        <a href="#garden">花園造景區</a>
+      </div>
+    </div>
+    <a class="nav-item" href="#animals">動物明星</a>
+    <div class="nav-item">
+      體驗活動
+      <div class="nav-dropdown">
+        <a href="#activities">餵食體驗</a>
+        <a href="#activities">農事體驗</a>
+        <a href="#activities">DIY 手作</a>
+        <a href="#activities">生態導覽</a>
+      </div>
+    </div>
+    <a class="nav-item" href="#gallery">相簿集錦</a>
+    <a class="nav-item" href="#info">票價資訊</a>
+    <a class="nav-item" href="#contact">交通指南</a>
+    <a class="nav-item highlight" href="#contact">線上預約</a>
+  </div>
+</nav>
+
+<!-- Hero Carousel -->
+<section class="hero" id="hero">
+  <div class="hero-track" id="heroTrack">
+    <div class="hero-slide">
+      <img src="LINE_ALBUM_1130119小奈良休閒農場動展查核_260514_1.jpg" alt="農場入口">
+      <div class="hero-overlay">
+        <h2>Welcome to Xiao Nara</h2>
+        <p>與可愛動物零距離接觸，享受田園悠閒時光</p>
+      </div>
+    </div>
+    <div class="hero-slide">
+      <img src="LINE_ALBUM_1130119小奈良休閒農場動展查核_260514_5.jpg" alt="農場風光">
+      <div class="hero-overlay">
+        <h2>Natural Scenery</h2>
+        <p>自然美景與溫馨互動，適合全家出遊的好去處</p>
+      </div>
+    </div>
+    <div class="hero-slide">
+      <img src="LINE_ALBUM_1130119小奈良休閒農場動展查核_260514_22.jpg" alt="動物互動">
+      <div class="hero-overlay">
+        <h2>Animal Encounter</h2>
+        <p>近距離觀賞各種珍禽與可愛小動物</p>
+      </div>
+    </div>
+    <div class="hero-slide">
+      <img src="LINE_ALBUM_1130119小奈良休閒農場動展查核_260514_27.jpg" alt="生態體驗">
+      <div class="hero-overlay">
+        <h2>Farm Experience</h2>
+        <p>探索農場日常，體驗餵食與照護樂趣</p>
+      </div>
+    </div>
+  </div>
+  <button class="hero-arrow prev" onclick="heroSlide(-1)">
+    <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button class="hero-arrow next" onclick="heroSlide(1)">
+    <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+  <div class="hero-dots" id="heroDots"></div>
+</section>
+
+<!-- Category Bar -->
+<div class="category-bar">
+  <span class="category-pill active">全部</span>
+  <span class="category-pill">可愛動物</span>
+  <span class="category-pill">珍禽鳥類</span>
+  <span class="category-pill">農場設施</span>
+  <span class="category-pill">自然景觀</span>
+  <span class="category-pill">查核紀錄</span>
+</div>
+
+<!-- Marquee -->
+<div class="marquee">
+  <div class="marquee-inner" id="marqueeText"></div>
+</div>
+
+<!-- Animals Section -->
+<section id="animals">
+  <div class="section-title fade-in">
+    <h2>Animal Stars</h2>
+    <p>園區人氣動物明星</p>
+    <div class="divider"></div>
+  </div>
+  <div class="product-grid" id="animalGrid"></div>
+</section>
+
+<!-- Feature Banners -->
+<div class="feature-banners fade-in" id="featureBanners">
+  <div class="feature-banner">
+    <img src="LINE_ALBUM_1130119小奈良休閒農場動展查核_260514_19.jpg" alt="園區風光">
+    <div class="feature-banner-overlay">
+      <h3>Farm Life</h3>
+      <p>體驗最真實的農場日常</p>
+    </div>
+  </div>
+  <div class="feature-banner">
+    <img src="LINE_ALBUM_1130119小奈良休閒農場動展查核_260514_28.jpg" alt="動物互動">
+    <div class="feature-banner-overlay">
+      <h3>Animal Care</h3>
+      <p>了解動物保護與照護知識</p>
+    </div>
+  </div>
+</div>
+
+<!-- Birds Section -->
+<section id="birds">
+  <div class="section-title fade-in">
+    <h2>Bird Paradise</h2>
+    <p>珍禽鳥類觀賞區</p>
+    <div class="divider"></div>
+  </div>
+  <div class="product-grid" id="birdGrid"></div>
+</section>
+
+<!-- Full Banner -->
+<div class="full-banner fade-in">
+  <img src="LINE_ALBUM_1130119小奈良休閒農場動展查核_260514_3.jpg" alt="農場全景">
+  <div class="full-banner-overlay">
+    <h2>Explore the Farm</h2>
+    <p>走進小奈良的美麗世界</p>
+  </div>
+</div>
+
+<!-- Farm Section -->
+<section id="farm">
+  <div class="section-title fade-in">
+    <h2>Farm Facilities</h2>
+    <p>農場設施與環境查核</p>
+    <div class="divider"></div>
+  </div>
+  <div class="product-grid" id="farmGrid"></div>
+</section>
+
+<!-- Activities / Info -->
+<section id="activities">
+  <div class="feature-banners fade-in">
+    <div class="feature-banner">
+      <img src="LINE_ALBUM_1130119小奈良休閒農場動展查核_260514_44.jpg" alt="體驗活動">
+      <div class="feature-banner-overlay">
+        <h3>Feeding Experience</h3>
+        <p>親手餵食可愛動物，留下美好回憶</p>
+      </div>
+    </div>
+    <div class="feature-banner">
+      <img src="LINE_ALBUM_1130119小奈良休閒農場動展查核_260514_50.jpg" alt="生態導覽">
+      <div class="feature-banner-overlay">
+        <h3>Eco Tour</h3>
+        <p>專業導覽帶您認識農場生態</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery">
+  <div class="section-title fade-in">
+    <h2>Photo Gallery</h2>
+    <p>@xiao.nara.farm</p>
+    <div class="divider"></div>
+  </div>
+  <div class="instagram-section">
+    <div class="instagram-grid" id="instaGrid"></div>
+  </div>
+</section>
+
+<!-- Ticket Info -->
+<section id="info">
+  <div class="section-title fade-in">
+    <h2>Visit Information</h2>
+    <p>票價資訊與營業時間</p>
+    <div class="divider"></div>
+  </div>
+  <div class="product-grid" style="grid-template-columns: repeat(3, 1fr); max-width: 900px;">
+    <div style="background:#fafafa;padding:30px;text-align:center;border:1px solid #e8e8e8;">
+      <h3 style="font-family:var(--font-display);font-size:20px;margin-bottom:8px;">Adult</h3>
+      <p style="font-size:28px;font-weight:600;margin-bottom:8px;">$200</p>
+      <p style="font-size:11px;color:#999;">全票 / 12歲以上</p>
+    </div>
+    <div style="background:#fafafa;padding:30px;text-align:center;border:1px solid #e8e8e8;">
+      <h3 style="font-family:var(--font-display);font-size:20px;margin-bottom:8px;">Child</h3>
+      <p style="font-size:28px;font-weight:600;margin-bottom:8px;">$100</p>
+      <p style="font-size:11px;color:#999;">半票 / 3-12歲</p>
+    </div>
+    <div style="background:#fafafa;padding:30px;text-align:center;border:1px solid #e8e8e8;">
+      <h3 style="font-family:var(--font-display);font-size:20px;margin-bottom:8px;">Free</h3>
+      <p style="font-size:28px;font-weight:600;margin-bottom:8px;">$0</p>
+      <p style="font-size:11px;color:#999;">免費 / 3歲以下</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer" id="contact">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>小奈良休閒農場</h4>
+      <div class="company-info">
+        <p>營業時間：AM 9:30 ~ PM 5:30</p>
+        <p>休園日：每週二</p>
+        <p>電話：(02) XXXX-XXXX</p>
+        <p>地址：新北市XXX區XXX路XX號</p>
+        <p>Email：info@xiaonara.com</p>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>園區導覽</h4>
+      <a href="#animals">可愛動物區</a><br>
+      <a href="#birds">珍禽觀賞區</a><br>
+      <a href="#farm">農場體驗區</a><br>
+      <a href="#garden">花園造景區</a><br>
+      <a href="#info">票價資訊</a>
+    </div>
+    <div class="footer-col">
+      <h4>體驗活動</h4>
+      <a href="#activities">餵食體驗</a><br>
+      <a href="#activities">農事體驗</a><br>
+      <a href="#activities">DIY 手作</a><br>
+      <a href="#activities">生態導覽</a><br>
+      <a href="#activities">團體預約</a>
+    </div>
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="LINE">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 5.82 2 10.5c0 2.95 1.95 5.55 4.87 7.14L6 22l4.2-2.28c.59.08 1.19.12 1.8.12 5.52 0 10-3.82 10-8.34C22 5.82 17.52 2 12 2z"/></svg>
+        </a>
+      </div>
+      <br>
+      <p>追蹤我們獲取最新活動資訊</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2024 小奈良休閒農場 Xiao Nara Leisure Farm. All Rights Reserved.</span>
+    <span>動物展演許可證號：XXXXXX</span>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">
+    <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <button class="lightbox-nav prev" onclick="lightboxNav(-1)">
+    <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav next" onclick="lightboxNav(1)">
+    <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+</div>
+
+<!-- Scroll Top -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
